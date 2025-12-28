@@ -69,6 +69,7 @@ Now the prompt has changed to (venv)
 Install packages
 
     pip install websocket-client smbus2
+    pip install RPi.GPIO
 Deactivate venv:
 
     deactivate
@@ -79,9 +80,9 @@ if there are errors
     which python
     python --version
     pip list
-(The pip list should include websocket-client and smbus2. If they're not there:
+(The pip list should include websocket-client and smbus2 and RPi.GPIO. If they're not there:
 
-    pip install websocket-client smbus2
+    pip install websocket-client smbus2 RPi.GPIO
 #### 9. Create a Systemd unit for autostart
 
     sudo nano /etc/systemd/system/es9018k2m.service
